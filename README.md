@@ -13,14 +13,14 @@ The app does not connect to Google Drive automatically. It does not store files 
 
 ## Views
 
-- Overview: scoreboard, response distribution, possible points recovered by topic (theoretical, not predicted).
+- Overview: Student Scoreboard with Overall and Per Meet modes, response distribution, possible points recovered by topic (theoretical, not predicted). Overall sums selected records per student; Per Meet ranks participants within each selected administration in chronological order when dates are known. Topic and question format filters may produce partial-exam scores.
 - Students: student-by-administration results and student/topic matrix.
 - Growth: one chart and synchronized student-by-meet comparison table with a metric dropdown (Score, Correct, Incorrect, Attempt Accuracy, Attempt Rate). Score defaults to recorded net points; correct/incorrect are counts. Full imported exams are used for matching student-meet pairs, even under topic/format filters. Missing observations stay gaps; unknown dates cause ID ordering with a warning. A single administration is not a trend.
 - Topics: topic performance, skill detail and clickable student/topic matrix.
 - Questions: each administration/question separately, sorted by correct rate, skip rate or question number.
 - Records: searchable, paginated source details and recorded results, including grading exceptions.
 
-Global filters: year, administration, student, grade, primary topic, question format. Export filtered CSV exports the global filter selection (not the Records-only search/outcome or inspected question). Formula-like text fields are prefixed with an apostrophe for spreadsheet safety; exports are analysis extracts, not replacements for the master CSV.
+Global filters: School Year, Administration, Student, Grade, Primary Topic, Question Format. Each dropdown supports multiple checkbox selections (OR within a filter, AND across filters); an empty selection means All. Reset Filters clears every selection. Heatmap drilldowns replace the Student and Primary Topic selections with the selected cell. Export filtered CSV exports the global filter selection (not the Records-only search/outcome or inspected question). Formula-like text fields are prefixed with an apostrophe for spreadsheet safety; exports are analysis extracts, not replacements for the master CSV.
 
 ## Data contract
 
