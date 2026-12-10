@@ -1,0 +1,13 @@
+*.csv
+*.xlsx
+*.xls
+*.tsv
+*.pdf
+*.jpeg
+*.jpg
+*.png
+*.webp
+*.zip
+.env*
+node_modules/
+.DS_Store
