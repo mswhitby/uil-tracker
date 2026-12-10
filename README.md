@@ -5,7 +5,7 @@ A standalone, read-only, local-first dashboard for UIL written competition resul
 ## Start
 
 1. Open `index.html` in a desktop browser (Chrome, Firefox, Edge or Safari).
-2. Download the current master CSV from your private Google Drive.
+2. Open the Results tab of your private Google Sheets master and download it as CSV.
 3. Select **Import master CSV**. Explore the six tabs and use the global filters.
 4. When the master CSV has new administrations, import the updated file. It replaces the active dataset; it does not append or modify the source.
 
@@ -15,7 +15,7 @@ The app does not connect to Google Drive automatically. It does not store files 
 
 - Overview: scoreboard, response distribution, possible points recovered by topic (theoretical, not predicted).
 - Students: student-by-administration results and student/topic matrix.
-- Growth: score percentage, accuracy, coverage, correct rate; missing observations stay gaps. Unknown dates cause ID ordering with a warning. A single administration is not a trend.
+- Growth: one chart and synchronized student-by-meet comparison table with a metric dropdown (Score, Correct, Incorrect, Attempt Accuracy, Attempt Rate). Score defaults to recorded net points; correct/incorrect are counts. Full imported exams are used for matching student-meet pairs, even under topic/format filters. Missing observations stay gaps; unknown dates cause ID ordering with a warning. A single administration is not a trend.
 - Topics: topic performance, skill detail and clickable student/topic matrix.
 - Questions: each administration/question separately, sorted by correct rate, skip rate or question number.
 - Records: searchable, paginated source details and recorded results, including grading exceptions.
